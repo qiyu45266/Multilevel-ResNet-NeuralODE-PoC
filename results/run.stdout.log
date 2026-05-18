@@ -1,0 +1,99 @@
+OMP: Warning #179: Function Can't set size of /tmp file failed:
+[11:56:21] device=cpu dataset=mnist depth=8 width=16 batch=128 budget=300.0s
+[11:56:21] === baseline ===
+[11:56:27] [baseline] t=   0.0s step=    1 loss=2.3160 acc=0.0523
+[11:56:37] [baseline] t=  10.3s step=   11 loss=2.2757 acc=0.1137
+[11:56:48] [baseline] t=  20.7s step=   21 loss=2.2907 acc=0.1137
+[11:56:58] [baseline] t=  30.7s step=   30 loss=3.3313 acc=0.2099
+[11:57:08] [baseline] t=  40.8s step=   39 loss=3.3763 acc=0.2149
+[11:57:18] [baseline] t=  50.8s step=   48 loss=2.8169 acc=0.2443
+[11:57:28] [baseline] t=  60.9s step=   57 loss=11.2225 acc=0.1817
+[11:57:38] [baseline] t=  71.1s step=   67 loss=11.3758 acc=0.1011
+[11:57:48] [baseline] t=  81.1s step=   76 loss=2.7420 acc=0.3528
+[11:57:58] [baseline] t=  91.2s step=   85 loss=6.4525 acc=0.2799
+[11:58:09] [baseline] t= 101.6s step=   95 loss=11.2830 acc=0.1079
+[11:58:18] [baseline] t= 111.6s step=  104 loss=2.3649 acc=0.3828
+[11:58:28] [baseline] t= 121.6s step=  114 loss=1.1165 acc=0.6733
+[11:58:38] [baseline] t= 131.7s step=  124 loss=1.0580 acc=0.6510
+[11:58:48] [baseline] t= 141.8s step=  134 loss=2.0433 acc=0.3718
+[11:58:59] [baseline] t= 152.2s step=  145 loss=0.4647 acc=0.8596
+[11:59:09] [baseline] t= 162.6s step=  156 loss=1.0912 acc=0.6486
+[11:59:20] [baseline] t= 173.0s step=  167 loss=0.4282 acc=0.8722
+[11:59:30] [baseline] t= 183.3s step=  178 loss=3.1856 acc=0.3065
+[11:59:40] [baseline] t= 193.7s step=  189 loss=0.4606 acc=0.8517
+[11:59:51] [baseline] t= 204.1s step=  200 loss=0.4578 acc=0.8537
+[12:00:01] [baseline] t= 214.5s step=  211 loss=0.6028 acc=0.7924
+[12:00:11] [baseline] t= 224.9s step=  222 loss=0.5355 acc=0.8301
+[12:00:22] [baseline] t= 235.3s step=  233 loss=0.8673 acc=0.7019
+[12:00:32] [baseline] t= 245.7s step=  244 loss=0.2775 acc=0.9170
+[12:00:43] [baseline] t= 256.1s step=  255 loss=1.6947 acc=0.5055
+[12:00:53] [baseline] t= 266.5s step=  266 loss=1.1579 acc=0.6224
+[12:01:03] [baseline] t= 276.8s step=  277 loss=0.6268 acc=0.7965
+[12:01:14] [baseline] t= 287.2s step=  288 loss=0.2726 acc=0.9154
+[12:01:24] [baseline] t= 297.6s step=  299 loss=1.2292 acc=0.6044
+[12:01:30] [baseline] FINAL t= 303.3s loss=1.2292 acc=0.6044
+[12:01:30] === multilevel (two-grid MG/Opt-style) ===
+[12:01:37] [multilevel] t=   0.0s vcycle=    1 loss=2.3085 acc=0.1032 alpha_avg=1.000
+[12:01:48] [multilevel] t=  11.4s vcycle=    4 loss=2.2642 acc=0.1814 alpha_avg=1.000
+[12:02:00] [multilevel] t=  22.9s vcycle=    7 loss=2.0892 acc=0.2077 alpha_avg=1.000
+[12:02:11] [multilevel] t=  34.4s vcycle=   10 loss=1.9923 acc=0.2277 alpha_avg=1.000
+[12:02:23] [multilevel] t=  46.0s vcycle=   13 loss=2.5557 acc=0.2265 alpha_avg=1.000
+[12:02:34] [multilevel] t=  57.5s vcycle=   16 loss=1.5882 acc=0.3941 alpha_avg=1.000
+[12:02:46] [multilevel] t=  69.1s vcycle=   19 loss=4.1121 acc=0.2014 alpha_avg=0.974
+[12:02:57] [multilevel] t=  80.6s vcycle=   22 loss=1.0856 acc=0.5604 alpha_avg=0.909
+[12:03:09] [multilevel] t=  92.0s vcycle=   25 loss=1.5684 acc=0.4112 alpha_avg=0.860
+[12:03:20] [multilevel] t= 103.4s vcycle=   28 loss=1.6450 acc=0.4627 alpha_avg=0.875
+[12:03:32] [multilevel] t= 114.9s vcycle=   31 loss=2.2946 acc=0.3955 alpha_avg=0.871
+[12:03:43] [multilevel] t= 126.3s vcycle=   34 loss=1.1342 acc=0.5798 alpha_avg=0.859
+[12:03:55] [multilevel] t= 137.9s vcycle=   37 loss=2.3429 acc=0.3406 alpha_avg=0.828
+[12:04:06] [multilevel] t= 149.5s vcycle=   40 loss=0.6043 acc=0.8029 alpha_avg=0.781
+[12:04:18] [multilevel] t= 161.0s vcycle=   43 loss=2.9112 acc=0.3680 alpha_avg=0.766
+[12:04:29] [multilevel] t= 172.4s vcycle=   46 loss=1.3827 acc=0.5879 alpha_avg=0.750
+[12:04:41] [multilevel] t= 183.9s vcycle=   49 loss=0.6853 acc=0.7668 alpha_avg=0.750
+[12:04:52] [multilevel] t= 195.5s vcycle=   52 loss=2.2823 acc=0.3475 alpha_avg=0.734
+[12:05:04] [multilevel] t= 207.1s vcycle=   55 loss=0.8565 acc=0.7214 alpha_avg=0.766
+[12:05:15] [multilevel] t= 218.6s vcycle=   58 loss=0.7598 acc=0.7376 alpha_avg=0.766
+[12:05:27] [multilevel] t= 230.1s vcycle=   61 loss=0.3949 acc=0.8691 alpha_avg=0.750
+[12:05:38] [multilevel] t= 241.6s vcycle=   64 loss=0.4995 acc=0.8334 alpha_avg=0.766
+[12:05:50] [multilevel] t= 253.2s vcycle=   67 loss=0.3058 acc=0.9082 alpha_avg=0.766
+[12:06:02] [multilevel] t= 264.9s vcycle=   70 loss=1.9654 acc=0.4052 alpha_avg=0.797
+[12:06:12] [multilevel] t= 274.9s vcycle=   72 loss=1.7440 acc=0.5699 alpha_avg=0.828
+[12:06:24] [multilevel] t= 286.6s vcycle=   75 loss=1.1217 acc=0.6415 alpha_avg=0.844
+[12:06:35] [multilevel] t= 298.2s vcycle=   78 loss=0.8896 acc=0.7350 alpha_avg=0.844
+[12:06:41] [multilevel] FINAL t= 305.7s loss=0.8896 acc=0.7350
+[12:06:41] [multilevel] prolongation accepted in 78/78 cycles
+[12:06:41] === neural ODE (dopri5 + adjoint) ===
+[12:06:41] [ode] integrator=rk4 step_size=0.5
+[12:06:48] [ode] t=   0.0s step=    1 loss=2.3233 acc=0.1032
+[12:06:58] [ode] t=  10.4s step=    8 loss=2.2808 acc=0.1856
+[12:07:08] [ode] t=  20.7s step=   15 loss=2.2569 acc=0.2033
+[12:07:19] [ode] t=  31.1s step=   22 loss=2.2241 acc=0.2066
+[12:07:29] [ode] t=  41.4s step=   29 loss=2.1959 acc=0.1950
+[12:07:40] [ode] t=  51.8s step=   36 loss=2.1665 acc=0.2042
+[12:07:50] [ode] t=  62.1s step=   43 loss=2.1524 acc=0.2069
+[12:08:00] [ode] t=  72.4s step=   50 loss=2.1290 acc=0.2354
+[12:08:11] [ode] t=  82.7s step=   57 loss=2.1085 acc=0.2319
+[12:08:21] [ode] t=  93.1s step=   64 loss=2.0923 acc=0.2363
+[12:08:31] [ode] t= 103.5s step=   71 loss=2.0755 acc=0.2311
+[12:08:42] [ode] t= 113.8s step=   78 loss=2.0769 acc=0.2208
+[12:08:52] [ode] t= 124.3s step=   85 loss=2.0221 acc=0.2487
+[12:09:02] [ode] t= 134.5s step=   92 loss=1.9856 acc=0.2618
+[12:09:13] [ode] t= 144.9s step=   99 loss=1.9859 acc=0.2475
+[12:09:23] [ode] t= 155.1s step=  106 loss=1.9305 acc=0.2747
+[12:09:34] [ode] t= 165.7s step=  113 loss=1.9200 acc=0.2790
+[12:09:44] [ode] t= 176.2s step=  120 loss=1.8864 acc=0.2869
+[12:09:55] [ode] t= 186.7s step=  127 loss=1.8670 acc=0.2871
+[12:10:05] [ode] t= 196.7s step=  133 loss=1.8779 acc=0.2855
+[12:10:15] [ode] t= 207.3s step=  140 loss=1.8577 acc=0.2709
+[12:10:25] [ode] t= 217.6s step=  147 loss=1.9379 acc=0.2498
+[12:10:36] [ode] t= 227.9s step=  154 loss=1.8506 acc=0.2960
+[12:10:46] [ode] t= 238.3s step=  161 loss=1.8428 acc=0.2865
+[12:10:52] [ode] FINAL t= 245.1s loss=1.8428 acc=0.2865
+[12:10:52] wrote results/summary.json
+
+Fontconfig error: No writable cache directories
+	/opt/homebrew/var/cache/fontconfig
+	/Users/adukopun/.cache/fontconfig
+	/Users/adukopun/.fontconfig
+Matplotlib is building the font cache; this may take a moment.
+wrote results/curves.png
